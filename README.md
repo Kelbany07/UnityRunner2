@@ -10,3 +10,4 @@ This project will feature sprites mostly created by me. Any sprites from outside
 I plan to incorporate a feature where the player can "shoot" to destroy the cat-like enemies.
 This endless runner will consist of a randomly generated layout that increases in difficulty/speed overtime. 
 Asides from pits the player will have to jump over, I also want to add objects the player can jump over, like boxes or bottles.
+Background assets: https://free-game-assets.itch.io/free-horizontal-game-backgrounds
